@@ -15,7 +15,7 @@
 
   <url>
     <loc>https://victorwyld.com/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <image:image>
       <image:loc>https://victorwyld.com/images/victor-wyld/victor-wyld-chateau-laurier-ottawa-august-2026.jpg</image:loc>
     </image:image>
@@ -23,7 +23,7 @@
 
   <url>
     <loc>https://victorwyld.com/about/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <image:image>
       <image:loc>https://victorwyld.com/images/victor-wyld/victor-wyld-philosopher-black-and-white-portrait.jpg</image:loc>
     </image:image>
@@ -31,7 +31,7 @@
 
   <url>
     <loc>https://victorwyld.com/work/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <image:image>
       <image:loc>https://victorwyld.com/images/victor-wyld/victor-wyld-canadian-philosopher-colour-portrait.jpg</image:loc>
     </image:image>
@@ -41,7 +41,7 @@
 
   <url>
     <loc>https://victorwyld.com/scrutinized-awareness/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-25</lastmod>
   </url>
 
   <url>
@@ -84,7 +84,7 @@
 
   <url>
     <loc>https://victorwyld.com/news/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-25</lastmod>
   </url>
 
   <url>
@@ -99,7 +99,7 @@
 
   <url>
     <loc>https://victorwyld.com/recognition-and-routing/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-25</lastmod>
   </url>
 
   <url>
@@ -107,12 +107,6 @@
     <lastmod>2026-11-04</lastmod>
   </url>
 
-  <!-- LITERARY WORK -->
-
-  <url>
-    <loc>https://victorwyld.com/tilde/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
 
   <!-- FIGURES INDEX -->
 

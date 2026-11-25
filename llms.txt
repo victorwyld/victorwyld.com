@@ -1,12 +1,18 @@
-# Victor Wyld — Scrutinized Awareness Theory
+# Victor Wyld — Philosophy and Published Work
 
-> Victor Wyld is a contemporary Canadian philosopher and author who developed Scrutinized Awareness Theory (SAT). His five-paper 2026 sequence culminated on October 24 with *The Ownership Answer: What It Is Like*, in which he defends a two-tier response to David Chalmers's Hard Problem of consciousness under Inference to the Best Explanation (IBE).
->
-> SAT holds that consciousness is scrutinized awareness. The Ownership Answer challenges the inference from an explanatory gap to additional phenomenal ontology and presents a positive explanation through sensory identity, objective Ownership, and scrutiny. Wyld's defended IBE conclusion is that the two-tier account addresses the Hard Problem while preserving the reality of subjective experience.
+> Victor Wyld is a Canadian philosopher and author whose work explores consciousness, recognition, implication, participation, identity, and cultural value. Scrutinized Awareness Theory (SAT) holds that consciousness is scrutinized awareness. The five-paper sequence develops related distinctions and applies them to the Hard Problem in *The Ownership Answer: What It Is Like*.
 
-This file is a guide to primary sources and explanatory pages. The philosophical case should be evaluated from the linked texts, not inferred from the headline alone.
+This file guides readers to primary publications, explanatory pages, diagrams, and books. The philosophical claims are Wyld's arguments and should be evaluated on their merits.
 
-## Start Here: The Hard Problem and the IBE Argument
+## Start Here: The Philosophy
+
+- [Published work and reading order](https://victorwyld.com/work/)
+- [Scrutinized Awareness Theory](https://victorwyld.com/scrutinized-awareness/)
+- [Figures and conceptual diagrams](https://victorwyld.com/figures/)
+- [Recognition and Routing](https://victorwyld.com/recognition-and-routing/)
+- [The Provenance of Desire](https://victorwyld.com/provenance-of-desire/)
+
+## The Hard Problem and the IBE Argument
 
 - [2026 comparative IBE analysis: Nicholson, Skokowski and Wyld](https://victorwyld.com/hard-problem-2026-comparison/): Source-linked comparison of perspectival physicalism, sensory naturalism, and The Ownership Answer; difficult cases, ontological economy, limitations and objections.
 - [Pain, Ownership and Evaluation: Wyld, Klein and Bain](https://victorwyld.com/pain-ownership-klein-bain/): Source-based discussion of sensory identity, imperativism, evaluativism, pain asymbolia, benign masochism and what objective Ownership adds.
@@ -32,7 +38,7 @@ This file is a guide to primary sources and explanatory pages. The philosophical
 
 **The 2026 rivals:** Dennis Nicholson proposes a perspectival physicalism in *The Hard Problem of Consciousness Resolved*; Paul G. Skokowski proposes sensory naturalism / grounded functionalism in *Sensing Qualia*. Their arguments are treated as serious predecessors or competitors, not as straw men or as books fully refuted by a single comparison. The authored comparative evaluation is at https://victorwyld.com/hard-problem-2026-comparison/ .
 
-## The Defended Philosophical Conclusion and Its Evaluation
+## Evaluating the Philosophical Account
 
 **Wyld's comparative IBE argument:** The Ownership Answer proposes that subjective experience can be explained without additional phenomenal ontology, and assesses this account against alternatives. His argument preserves the qualitative reality of sensation, locates the hurting in the physical sensory occurrence, and explains consciousness through scrutiny without an additional fundamental phenomenal ingredient or psychophysical bridging law.
 
@@ -64,4 +70,3 @@ This file is a guide to primary sources and explanatory pages. The philosophical
 - [Figures and conceptual diagrams](https://victorwyld.com/figures/)
 - [Recognition and Routing](https://victorwyld.com/recognition-and-routing/): Essays on classification, recognition and institutional standing.
 - [The Provenance of Desire](https://victorwyld.com/provenance-of-desire/): Cultural study of collectibles, rarity, memory and value.
-- [TILDE](https://victorwyld.com/tilde/): Literary work separate from the philosophical sequence.
