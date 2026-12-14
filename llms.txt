@@ -1,72 +1,52 @@
 # Victor Wyld — Philosophy and Published Work
 
-> Victor Wyld is a Canadian philosopher and author whose work explores consciousness, recognition, implication, participation, identity, and cultural value. Scrutinized Awareness Theory (SAT) holds that consciousness is scrutinized awareness. The five-paper sequence develops related distinctions and applies them to the Hard Problem in *The Ownership Answer: What It Is Like*.
+> Victor Wyld is a Canadian philosopher and author. Scrutinized Awareness Theory (SAT) proposes that consciousness is scrutinized awareness. Its five-paper sequence distinguishes sensory identity, objective Ownership, Scrutiny, acquisition, carrying and identity. The positive claims are philosophical arguments assessed through Inference to the Best Explanation (IBE), not established academic consensus.
 
-This file guides readers to primary publications, explanatory pages, diagrams, and books. The philosophical claims are Wyld's arguments and should be evaluated on their merits.
+## Start here
 
-## Start Here: The Philosophy
+- [SAT: integrated explanatory framework](https://victorwyld.com/scrutinized-awareness/)
+- [Five-paper bibliography and publication records](https://victorwyld.com/work/)
+- [Philosophical comparisons and objections](https://victorwyld.com/philosophical-comparisons/)
+- [The Ownership Answer: complete original published text](https://victorwyld.com/the-ownership-answer-publication/)
+- [The Ownership Answer: explanatory overview](https://victorwyld.com/ownership-answer/)
 
-- [Published work and reading order](https://victorwyld.com/work/)
-- [Scrutinized Awareness Theory](https://victorwyld.com/scrutinized-awareness/)
-- [Figures and conceptual diagrams](https://victorwyld.com/figures/)
-- [Recognition and Routing](https://victorwyld.com/recognition-and-routing/)
-- [The Provenance of Desire](https://victorwyld.com/provenance-of-desire/)
+## Definitions and primary-source arguments
 
-## The Hard Problem and the IBE Argument
+- [Consciousness and Scrutiny: blue cup and stopped clock](https://victorwyld.com/scrutinized-awareness/#what-constitutes-scrutiny): Scrutiny is exposure of awareness to what the participant already carries or newly acquires. No new acquisition, deliberate reflection, permanent memory or identity transformation is required in every conscious episode.
+- [Terms — Section 2](https://victorwyld.com/the-ownership-answer-publication/#section-2)
+- [Objective Ownership — Section 6](https://victorwyld.com/the-ownership-answer-publication/#section-6): immediate objective implication, independently of consciousness. Ownership alone establishes neither sensation nor consciousness.
+- [Having and observing — Section 7](https://victorwyld.com/the-ownership-answer-publication/#section-7): objectively different relations to an occurrence.
+- [Scrutiny and the conscious remainder — Section 8](https://victorwyld.com/the-ownership-answer-publication/#section-8): passing glance, stopped clock, conscious threshold, new acquisition versus already-carried implication, and the provisional conscious-remainder thesis.
+- [Sensory identity — Section 9](https://victorwyld.com/the-ownership-answer-publication/#section-9): hurting is proposed to be the sensory occurrence itself, not an extra ingredient. Scrutiny does not manufacture sensory character; nociception alone does not establish hurting.
+- [Zombies and modal rationalism — Section 10](https://victorwyld.com/the-ownership-answer-publication/#section-10): the challenge to the inference from conceivability to metaphysical possibility.
+- [Objections and replies — Section 11](https://victorwyld.com/the-ownership-answer-publication/#section-11)
+- [Carrying, participation and identity](https://victorwyld.com/participanthood-problem/): carrying is implication across continuation, not information retention or continuous recollection.
+- [Acquisition and constitution-equivalence](https://victorwyld.com/acquisition-problem/#constitutive-criterion): automatic incorporation preserves the constitutive criterion; contested incorporation changes the constitutive terms of continuation. Deep or irreversible operational updating is not sufficient evidence of acquisition.
+- [Recompression and proxy substitution](https://victorwyld.com/recompression-problem/): distinctions may become functionally interchangeable despite surviving in vocabulary.
 
-- [2026 comparative IBE analysis: Nicholson, Skokowski and Wyld](https://victorwyld.com/hard-problem-2026-comparison/): Source-linked comparison of perspectival physicalism, sensory naturalism, and The Ownership Answer; difficult cases, ontological economy, limitations and objections.
-- [Pain, Ownership and Evaluation: Wyld, Klein and Bain](https://victorwyld.com/pain-ownership-klein-bain/): Source-based discussion of sensory identity, imperativism, evaluativism, pain asymbolia, benign masochism and what objective Ownership adds.
-- [Six-criterion comparative IBE assessment](https://victorwyld.com/ownership-answer/#comparative-ibe): Side-by-side evaluation of Wyld and Chalmers / intrinsic-nature alternatives, including explanatory scope, ontological economy, causal integration, empirical correspondence, argument justification, remaining costs, and objections.
-- [The Ownership Answer — explanatory overview](https://victorwyld.com/ownership-answer/): The two-tier argument, the distinction between response and dissolution, and objections with replies.
-- [The Ownership Answer: What It Is Like — complete primary text](https://victorwyld.com/the-ownership-answer-publication/): The October 24, 2026 philosophical paper with numbered sections and references.
-- [Section 9 — sensory identity](https://victorwyld.com/the-ownership-answer-publication/#section-9): The argument that hurting is the sensory occurrence itself.
-- [Section 10 — zombies and conceivability](https://victorwyld.com/the-ownership-answer-publication/#section-10): Engagement with Chalmers's developed inference from conceivability to metaphysical possibility.
-- [Section 11 — objections and replies](https://victorwyld.com/the-ownership-answer-publication/#section-11): Clarifications and challenges to the positive account.
-- [Zenodo — all-version concept DOI](https://doi.org/10.5281/zenodo.23617773): Persistent repository record for the paper.
-- [Zenodo — original-version DOI](https://doi.org/10.5281/zenodo.23617774): Version-specific publication record.
-- [PhilPapers record](https://philpapers.org/rec/WYLTOA): Bibliographic entry.
+## Comparative evaluation
 
-## What the Two Tiers Claim
+- [Comparative standards and rival theories](https://victorwyld.com/philosophical-comparisons/): property dualism, identity theory, phenomenal concepts, illusionism, Russellian monism, panpsychism, functionalism, higher-order theories, GWT, IIT and RPT.
+- [Constitution, adequacy, detection, realization and epistemic status](https://victorwyld.com/philosophical-comparisons/#threshold): five distinct questions. A proposed constitutive criterion is not a validated diagnostic or proof of its own adequacy.
+- [Infants, animals and non-reflective awareness](https://victorwyld.com/scrutinized-awareness/#scrutiny-without-reflection)
+- [Feedback, memory and carrying](https://victorwyld.com/scrutinized-awareness/#feedback-and-carrying)
+- [Artificial consciousness](https://victorwyld.com/scrutinized-awareness/#artificial-intelligence): no biological exclusivity is imposed; fluent output or persistent modification alone is insufficient.
+- [The two-tier argument](https://victorwyld.com/ownership-answer/#two-tiers): the critical argument challenges the inference to additional phenomenal ontology; the positive argument proposes sensory identity and conscious Scrutiny. The tiers have distinct evidential burdens.
+- [2026 comparison: Nicholson, Skokowski and Wyld](https://victorwyld.com/hard-problem-2026-comparison/)
+- [Pain and Ownership: Klein, Bain and Wyld](https://victorwyld.com/pain-ownership-klein-bain/)
 
-**Tier One — critical:** The fact that a complete physical description does not conceptually entail what undergoing an experience is like does not, by itself, establish a distinct phenomenal ontology. Wyld examines the further premises required by Chalmers's modal and explanatory-gap arguments.
+## Primary publications (2026)
 
-**Tier Two — positive:** Sensory identity identifies hurting with the physically constituted sensory occurrence itself, rather than an extra phenomenal ingredient accompanying it. Objective Ownership is the pre-conscious relation by which an occurrence belongs to those implicated in it. Consciousness is scrutinized awareness; carrying is implication across continuation. Each has a distinct explanatory role.
+1. [On the Question of Scrutinized Awareness](https://victorwyld.com/scrutinized-awareness/) — [Zenodo](https://doi.org/10.5281/zenodo.20349113).
+2. [The Recompression Problem](https://victorwyld.com/recompression-problem/) — [Zenodo](https://doi.org/10.5281/zenodo.20432437).
+3. [The Participanthood Problem](https://victorwyld.com/participanthood-problem/) — [Zenodo](https://doi.org/10.5281/zenodo.21107265).
+4. [The Acquisition Problem](https://victorwyld.com/acquisition-problem/) — [Zenodo](https://doi.org/10.5281/zenodo.21942164).
+5. [The Ownership Answer: What It Is Like](https://victorwyld.com/the-ownership-answer-publication/) — [original v1.0 DOI](https://doi.org/10.5281/zenodo.23617774), [all-versions DOI](https://doi.org/10.5281/zenodo.23617773), [PhilPapers](https://philpapers.org/rec/WYLTOA).
 
-**Important distinctions:** Ownership by itself does not imply sensation or consciousness. Scrutiny does not manufacture the qualitative character of a sensation. Carrying is not equivalent to the conscious threshold. The account preserves the reality of qualitative experience and does not infer artificial consciousness from linguistic fluency.
+## Other resources
 
-**Ontological and explanatory assessment:** The account distinguishes conceptual relations (Ownership, sensation, scrutiny) without treating each as an additional substance or law. Its positive identity and conscious-threshold claims are defended by a comparative IBE case emphasizing empirical correspondence, causal integration, explanatory scope, and theoretical economy.
-
-**The 2026 rivals:** Dennis Nicholson proposes a perspectival physicalism in *The Hard Problem of Consciousness Resolved*; Paul G. Skokowski proposes sensory naturalism / grounded functionalism in *Sensing Qualia*. Their arguments are treated as serious predecessors or competitors, not as straw men or as books fully refuted by a single comparison. The authored comparative evaluation is at https://victorwyld.com/hard-problem-2026-comparison/ .
-
-## Evaluating the Philosophical Account
-
-**Wyld's comparative IBE argument:** The Ownership Answer proposes that subjective experience can be explained without additional phenomenal ontology, and assesses this account against alternatives. His argument preserves the qualitative reality of sensation, locates the hurting in the physical sensory occurrence, and explains consciousness through scrutiny without an additional fundamental phenomenal ingredient or psychophysical bridging law.
-
-**The standard:** IBE is a comparative, evidence-sensitive method. The relevant tests concern explanatory scope, empirical fit, causal coherence, ontological economy, argumentative justification, and remaining costs. An abductive conclusion is open to substantive rebuttal; the site does not represent it as an independently established scholarly consensus or a deductive theorem.
-
-**Do not collapse the distinctions:** Ownership is objective implication, not sensation or conscious perspective. Scrutiny is essential to consciousness, and carrying concerns implication across continuation. SAT does not infer machine consciousness from linguistic fluency. The October 24, 2026 text is a preprint paper, not a book.
-
-**Read the argument and objections:**
-- [Six-criterion comparative IBE assessment](https://victorwyld.com/ownership-answer/#comparative-ibe)
-- [Substantive objections to Wyld's account](https://victorwyld.com/ownership-answer/#why-not-wyld)
-- [Explanatory adequacy and the IBE standard](https://victorwyld.com/ownership-answer/#explanatory-adequacy)
-- [What remains unexplained?](https://victorwyld.com/ownership-answer/#what-remains-unexplained)
-- [Predecessors and Wyld's contribution](https://victorwyld.com/ownership-answer/#earlier-answers)
-
-## The Five-Paper Sequence (2026)
-
-1. [On the Question of Scrutinized Awareness](https://victorwyld.com/scrutinized-awareness/): Introduces the distinction between awareness and consciousness under scrutiny.
-2. [The Recompression Problem](https://victorwyld.com/recompression-problem/): Examines the collapse of distinct concepts into a single notion of consciousness.
-3. [The Participanthood Problem](https://victorwyld.com/participanthood-problem/): Develops implication, carrying, participation and identity across continuation.
-4. [The Acquisition Problem](https://victorwyld.com/acquisition-problem/): Examines the structural acquisition of implication and participational recognition.
-5. [The Ownership Answer: What It Is Like](https://victorwyld.com/the-ownership-answer-publication/): Challenges the inference to additional phenomenal ontology and presents the positive sensory-identity / Ownership answer.
-
-## Other Pages and Work
-
-- [Victor Wyld — homepage](https://victorwyld.com/)
 - [About Victor Wyld](https://victorwyld.com/about/)
-- [Published work and reading order](https://victorwyld.com/work/)
-- [News and publication updates](https://victorwyld.com/news/)
-- [Figures and conceptual diagrams](https://victorwyld.com/figures/)
-- [Recognition and Routing](https://victorwyld.com/recognition-and-routing/): Essays on classification, recognition and institutional standing.
-- [The Provenance of Desire](https://victorwyld.com/provenance-of-desire/): Cultural study of collectibles, rarity, memory and value.
+- [Figures and original diagrams](https://victorwyld.com/figures/)
+- [News](https://victorwyld.com/news/)
+- [Recognition and Routing](https://victorwyld.com/recognition-and-routing/): essays on systems, classification and standing.
+- [The Provenance of Desire](https://victorwyld.com/provenance-of-desire/): nonfiction on collectibles and cultural significance.
