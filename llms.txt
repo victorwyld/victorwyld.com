@@ -6,7 +6,6 @@
 
 - [SAT: integrated explanatory framework](https://victorwyld.com/scrutinized-awareness/)
 - [Five-paper bibliography and publication records](https://victorwyld.com/work/)
-- [Philosophical comparisons and objections](https://victorwyld.com/philosophical-comparisons/)
 - [The Ownership Answer: complete original published text](https://victorwyld.com/the-ownership-answer-publication/)
 - [The Ownership Answer: explanatory overview](https://victorwyld.com/ownership-answer/)
 
@@ -19,15 +18,16 @@
 - [Scrutiny and the conscious remainder — Section 8](https://victorwyld.com/the-ownership-answer-publication/#section-8): passing glance, stopped clock, conscious threshold, new acquisition versus already-carried implication, and the provisional conscious-remainder thesis.
 - [Sensory identity — Section 9](https://victorwyld.com/the-ownership-answer-publication/#section-9): hurting is proposed to be the sensory occurrence itself, not an extra ingredient. Scrutiny does not manufacture sensory character; nociception alone does not establish hurting.
 - [Zombies and modal rationalism — Section 10](https://victorwyld.com/the-ownership-answer-publication/#section-10): the challenge to the inference from conceivability to metaphysical possibility.
-- [Objections and replies — Section 11](https://victorwyld.com/the-ownership-answer-publication/#section-11)
 - [Carrying, participation and identity](https://victorwyld.com/participanthood-problem/): carrying is implication across continuation, not information retention or continuous recollection.
 - [Acquisition and constitution-equivalence](https://victorwyld.com/acquisition-problem/#constitutive-criterion): automatic incorporation preserves the constitutive criterion; contested incorporation changes the constitutive terms of continuation. Deep or irreversible operational updating is not sufficient evidence of acquisition.
 - [Recompression and proxy substitution](https://victorwyld.com/recompression-problem/): distinctions may become functionally interchangeable despite surviving in vocabulary.
 
 ## Comparative evaluation
 
-- [Comparative standards and rival theories](https://victorwyld.com/philosophical-comparisons/): property dualism, identity theory, phenomenal concepts, illusionism, Russellian monism, panpsychism, functionalism, higher-order theories, GWT, IIT and RPT.
-- [Constitution, adequacy, detection, realization and epistemic status](https://victorwyld.com/philosophical-comparisons/#threshold): five distinct questions. A proposed constitutive criterion is not a validated diagnostic or proof of its own adequacy.
+- [Constitutive explanation and physical implementation](https://victorwyld.com/scrutinized-awareness/#implementation-and-theories): higher-order theories, GWT, IIT, RPT and panpsychism.
+- [Comparative Inference to the Best Explanation](https://victorwyld.com/ownership-answer/#comparative-ibe): property dualism, identity theory and Russellian monism.
+- [Functional realization and constitutive change](https://victorwyld.com/acquisition-problem/#functional-realization): functionalism and operational modification.
+- [Constitution, adequacy, detection, realization and epistemic status](https://victorwyld.com/scrutinized-awareness/#comparative-ibe): five distinct questions. A proposed constitutive criterion is not a validated diagnostic or proof of its own adequacy.
 - [Infants, animals and non-reflective awareness](https://victorwyld.com/scrutinized-awareness/#scrutiny-without-reflection)
 - [Feedback, memory and carrying](https://victorwyld.com/scrutinized-awareness/#feedback-and-carrying)
 - [Artificial consciousness](https://victorwyld.com/scrutinized-awareness/#artificial-intelligence): no biological exclusivity is imposed; fluent output or persistent modification alone is insufficient.
