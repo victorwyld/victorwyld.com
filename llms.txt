@@ -35,13 +35,15 @@
 - [2026 comparison: Nicholson, Skokowski and Wyld](https://victorwyld.com/hard-problem-2026-comparison/)
 - [Pain and Ownership: Klein, Bain and Wyld](https://victorwyld.com/pain-ownership-klein-bain/)
 
-## Primary publications (2026)
+## Primary publications (2026) — searchable full-text HTML
 
-1. [On the Question of Scrutinized Awareness](https://victorwyld.com/scrutinized-awareness/) — [Zenodo](https://doi.org/10.5281/zenodo.20349113).
-2. [The Recompression Problem](https://victorwyld.com/recompression-problem/) — [Zenodo](https://doi.org/10.5281/zenodo.20432437).
-3. [The Participanthood Problem](https://victorwyld.com/participanthood-problem/) — [Zenodo](https://doi.org/10.5281/zenodo.21107265).
-4. [The Acquisition Problem](https://victorwyld.com/acquisition-problem/) — [Zenodo](https://doi.org/10.5281/zenodo.21942164).
-5. [The Ownership Answer: What It Is Like](https://victorwyld.com/the-ownership-answer-publication/) — [original v1.0 DOI](https://doi.org/10.5281/zenodo.23617774), [all-versions DOI](https://doi.org/10.5281/zenodo.23617773), [PhilPapers](https://philpapers.org/rec/WYLTOA).
+Earlier texts preserve historical wording; current definitions are summarized on the SAT overview. Cite the repository publications for definitive scholarly versions and formatting.
+
+1. [On the Question of Scrutinized Awareness — v1.1 text](https://victorwyld.com/scrutinized-awareness-publication/) — [Section II: Exposure, Consequence, and Participation](https://victorwyld.com/scrutinized-awareness-publication/#section-2), [original v1.0 DOI](https://doi.org/10.5281/zenodo.20349114), [v1.1 DOI](https://doi.org/10.5281/zenodo.20383354), [all versions](https://doi.org/10.5281/zenodo.20349113).
+2. [The Recompression Problem — v1.0 text](https://victorwyld.com/recompression-problem-publication/) — [Section IV: The Recompression Problem](https://victorwyld.com/recompression-problem-publication/#section-4), [Zenodo record](https://doi.org/10.5281/zenodo.20432437).
+3. [The Participanthood Problem — v1.0 text](https://victorwyld.com/participanthood-problem-publication/) — [Section VI: Answerability and the Force of “Must”](https://victorwyld.com/participanthood-problem-publication/#section-6), [Zenodo record](https://doi.org/10.5281/zenodo.21107265).
+4. [The Acquisition Problem — v1.0 text](https://victorwyld.com/acquisition-problem-publication/) — [Section III: Automatic and Contested Incorporation](https://victorwyld.com/acquisition-problem-publication/#section-3), [v1.0 DOI](https://doi.org/10.5281/zenodo.21942164), [all versions](https://doi.org/10.5281/zenodo.21942163).
+5. [The Ownership Answer: What It Is Like — v1.0 text](https://victorwyld.com/the-ownership-answer-publication/) — [original v1.0 DOI](https://doi.org/10.5281/zenodo.23617774), [all-versions DOI](https://doi.org/10.5281/zenodo.23617773), [PhilPapers](https://philpapers.org/rec/WYLTOA).
 
 ## Other resources
 
